@@ -60,6 +60,11 @@ zh-TW:
     mark_page_blank:
       saved_and_next_notice: 已儲存。移至下一頁。
       saved_notice: 已儲存
+    markup_errors:
+      generic: 請檢查標記中是否有缺少角括號，或跨越段落或表格儲存格的標籤。
+      mismatched: 第 %{line} 行 — 請檢查 </%{tag}>，必須先以 </%{expected}> 關閉開頭標籤。
+      unclosed: 第 %{line} 行 — 請在段落或表格儲存格結束前，用 </%{tag}> 關閉 <%{tag}>。
+      unexpected: 第 %{line} 行 — 請檢查 </%{tag}>，其開頭標籤在此處或另一個段落或表格儲存格中缺失。
     save_buttons:
       ai_draft_fields: AI 草稿
       ai_draft_fields_tooltip: 將 AI 產生的文字複製到欄位
@@ -95,12 +100,10 @@ zh-TW:
       unavailable: 暫時草稿不再可用。顯示你的已儲存版本。返回上一頁或分頁，在繼續前復原未儲存內容。
       view_draft: 檢視保留草稿
     save_transcription:
-      error_message: 解析轉錄中的標記時發生錯誤。此類錯誤通常在缺少角括號或 HTML 標籤保持開啟時發生。檢查文字中 < 或 > 符號的任何實例。（解析器錯誤是：%{error_message}）
       saved_and_next_notice: 已儲存。移至下一頁。
       saved_notice: 已儲存
       you_may_save_notice: 你作為訪客最多可儲存 %{guest_deed_count} 個轉錄。
     save_translation:
-      error_message: 解析翻譯中的標記時發生錯誤。此類錯誤通常在缺少角括號或 HTML 標籤保持開啟時發生。檢查文字中 < 或 > 符號的任何實例。（解析器錯誤是：%{error_message}）
       notice: 你作為訪客最多可儲存 %{guest_deed_count} 個轉錄。
     translate:
       autolink: 自動連結
